@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OEM Wireless CarPlay &amp; Android Auto Compatibility Guide | AUVETO</title>
+  <meta name="description" content="Check factory head unit compatibility, wiring prerequisites, and DIY installation requirements for Toyota, Lexus, and Mercedes-Benz wireless CarPlay &amp; Android Auto integration modules." />
+  <link rel="canonical" href="https://guides.auveto.com/" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <!-- GEO & SEO 结构化数据：帮助搜索引擎与 AI 理解文章与问答 -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "TechArticle",
+        "headline": "OEM Wireless CarPlay & Android Auto Head Unit Compatibility Guide",
+        "description": "Technical compatibility reference and pre-installation checklist for factory infotainment systems.",
+        "author": {
+          "@type": "Organization",
+          "name": "AUVETO",
+          "url": "https://auveto.com"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "AUVETO",
+          "url": "https://auveto.com"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does an OEM CarPlay integration module replace the factory screen?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. An OEM integration interface connects behind the factory head unit via plug-and-play harnesses, retaining the original display, factory backup camera, and steering wheel controls."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What must be verified before ordering a wireless CarPlay retrofit module?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Confirm the vehicle make, model year, factory head unit system version (such as NTG generation or Entune/Touch version), and whether factory AUX audio input is active."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="https://auveto.com/" target="_blank" rel="noopener">
+        AUVETO <span class="badge">Compatibility Docs</span>
+      </a>
+      <nav aria-label="Primary Navigation">
+        <a href="#compatibility-matrix">Compatibility</a>
+        <a href="#prerequisites">Prerequisites</a>
+        <a href="#faq">FAQ</a>
+        <a class="btn btn-sm" href="https://auveto.com/" target="_blank" rel="noopener">Visit Store &rarr;</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- 首屏核心概述与主站入口 -->
+    <section class="hero">
+      <p class="eyebrow">Technical Reference &amp; Fitment Verification</p>
+      <h1>OEM Wireless CarPlay &amp; Android Auto Compatibility Guide</h1>
+      <p class="lead">
+        Verify factory head unit generation, audio routing requirements, and installation prerequisites before selecting a plug-and-play integration module.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://auveto.com/" target="_blank" rel="noopener">
+          Browse Compatible Kits on AUVETO.com
+        </a>
+        <a class="btn btn-secondary" href="https://wa.me/8613432309290" target="_blank" rel="noopener">
+          Verify Head Unit via WhatsApp
+        </a>
+      </div>
+    </section>
+
+    <!-- 交互式适配速查表 -->
+    <section id="compatibility-matrix" class="card">
+      <div class="section-head">
+        <div>
+          <h2>Factory System Compatibility Matrix</h2>
+          <p class="muted">Filter by vehicle make or system keyword to check baseline fitment requirements.</p>
+        </div>
+        <div class="filters">
+          <select id="makeFilter" aria-label="Filter by Make">
+            <option value="all">All Makes</option>
+            <option value="Toyota">Toyota</option>
+            <option value="Lexus">Lexus</option>
+            <option value="Mercedes-Benz">Mercedes-Benz</option>
+          </select>
+          <input id="searchInput" type="search" placeholder="Search model, year, NTG..." aria-label="Search compatibility table" />
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="fitmentTable">
+          <thead>
+            <tr>
+              <th>Make</th>
+              <th>Model &amp; Year Range</th>
+              <th>Factory System</th>
+              <th>Key Requirement</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-make="Lexus">
+              <td><strong>Lexus</strong></td>
+              <td>GS Series (1999–2002)</td>
+              <td>Factory OEM Display Unit</td>
+              <td>Lexus GS specific interface; confirm dashboard connector type</td>
+              <td><a href="https://auveto.com/" target="_blank" rel="noopener">View Kit &rarr;</a></td>
+            </tr>
+            <tr data-make="Toyota">
+              <td><strong>Toyota</strong></td>
+              <td>Camry / RAV4 / Corolla (2014–2019)</td>
+              <td>Toyota Touch 2 / Entune 2.0</td>
+              <td>Requires 16-pin / 28-pin factory harness match; no OEM CarPlay</td>
+              <td><a href="https://auveto.com/" target="_blank" rel="noopener">View Kit &rarr;</a></td>
+            </tr>
+            <tr data-make="Mercedes-Benz">
+              <td><strong>Mercedes-Benz</strong></td>
+              <td>C / E / GLC / GLA (2015–2018)</td>
+              <td>NTG 5.0 / NTG 5.1 / NTG 5.2</td>
+              <td>Requires active AUX or USB audio activation; LVDS 4-pin</td>
+              <td><a href="https://auveto.com/" target="_blank" rel="noopener">View Kit &rarr;</a></td>
+            </tr>
+            <tr data-make="Mercedes-Benz">
+              <td><strong>Mercedes-Benz</strong></td>
+              <td>A / B / CLA / E / CLS (2012–2015)</td>
+              <td>NTG 4.5 / NTG 4.7</td>
+              <td>Verify Becker Map Pilot slot or 4-pin round LVDS connector</td>
+              <td><a href="https://auveto.com/" target="_blank" rel="noopener">View Kit &rarr;</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- 安装前检查清单（适合 AI 提取结构化要点） -->
+    <section id="prerequisites" class="grid-2">
+      <article class="card">
+        <h2>3-Step Pre-Order Verification</h2>
+        <ol class="checklist">
+          <li><strong>Identify Head Unit UI:</strong> Check the factory main menu style and software version rather than relying solely on registration year (especially for regional imports).</li>
+          <li><strong>Confirm Audio Input Path:</strong> Most retrofit interfaces route audio through factory AUX or AMI/USB media channels.</li>
+          <li><strong>Check Dashboard Clearance:</strong> Ensure space behind or beneath the glovebox/head unit to house the interface box cleanly.</li>
+        </ol>
+      </article>
+
+      <article class="card">
+        <h2>Global DIY &amp; Local Shop Support</h2>
+        <p>
+          All modules ship worldwide and use non-destructive plug-and-play harnesses—no factory wire cutting is required.
+        </p>
+        <p>
+          Owners can install the module themselves using our step-by-step wiring diagrams or take the kit to any local car audio specialist. Need a quick check before ordering? Send a photo of your factory head unit screen to our technical support team.
+        </p>
+        <a class="text-link" href="https://auveto.com/" target="_blank" rel="noopener">
+          Explore Full Product Catalog &amp; Shipping Info on auveto.com &rarr;
+        </a>
+      </article>
+    </section>
+
+    <!-- 常见问题（与页面顶部 JSON-LD 保持一致） -->
+    <section id="faq" class="card">
+      <h2>Frequently Asked Questions</h2>
+      <details open>
+        <summary>Does an OEM CarPlay integration module replace the factory screen?</summary>
+        <p>No. An OEM integration interface connects behind the factory head unit via plug-and-play harnesses, retaining the original display, factory backup camera, and steering wheel controls.</p>
+      </details>
+      <details>
+        <summary>What must be verified before ordering a wireless CarPlay retrofit module?</summary>
+        <p>Confirm the vehicle make, model year, factory head unit system version (such as NTG generation or Entune/Touch version), and whether factory AUX audio input is active.</p>
+      </details>
+      <details>
+        <summary>Can I switch back to the original factory car menu anytime?</summary>
+        <p>Yes. Holding the designated factory button (such as NAV, BACK, or C/CLR depending on the vehicle) switches instantly between the original OEM interface and wireless CarPlay / Android Auto.</p>
+      </details>
+    </section>
+
+    <!-- 底部转化引导 -->
+    <section class="cta-banner">
+      <h2>Unsure Which Interface Matches Your Dashboard?</h2>
+      <p>Send your vehicle year, model, and a clear photo of your head unit main menu for 1-on-1 compatibility confirmation.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://auveto.com/" target="_blank" rel="noopener">Go to auveto.com</a>
+        <a class="btn btn-secondary" href="https://wa.me/8613432309290" target="_blank" rel="noopener">WhatsApp: +86 13432309290</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 AUVETO. Technical Compatibility Reference.</span>
+      <a href="https://auveto.com/" target="_blank" rel="noopener">Official Store: auveto.com</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const makeFilter = document.getElementById('makeFilter');
+      const searchInput = document.getElementById('searchInput');
+      const rows = Array.from(document.querySelectorAll('#fitmentTable tbody tr'));
+
+      function filterRows() {
+        const selectedMake = makeFilter.value;
+        const keyword = searchInput.value.trim().toLowerCase();
+
+        rows.forEach((row) => {
+          const rowMake = row.getAttribute('data-make');
+          const text = row.textContent.toLowerCase();
+          const matchMake = selectedMake === 'all' || rowMake === selectedMake;
+          const matchKeyword = !keyword || text.includes(keyword);
+          row.style.display = matchMake && matchKeyword ? '' : 'none';
+        });
+      }
+
+      makeFilter.addEventListener('change', filterRows);
+      searchInput.addEventListener('input', filterRows);
+    })();
+  </script>
+</body>
+</html>
