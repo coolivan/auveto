@@ -13,10 +13,10 @@ Use the [online compatibility guide](https://guides.auveto.com/#compatibility-ma
 
 | Make | Model & Year Range | Factory System | Key Requirement | Action |
 | --- | --- | --- | --- | --- |
-| Lexus | GS Series (1999–2002) | Factory OEM Display Unit | Lexus GS specific interface; confirm dashboard connector type | [View Kit →](https://auveto.com/) |
-| Toyota | Camry / RAV4 / Corolla (2014–2019) | Toyota Touch 2 / Entune 2.0 | Requires 16-pin / 28-pin factory harness match; no OEM CarPlay | [View Kit →](https://auveto.com/) |
-| Mercedes-Benz | C / E / GLC / GLA (2015–2018) | NTG 5.0 / NTG 5.1 / NTG 5.2 | Requires active AUX or USB audio activation; LVDS 4-pin | [View Kit →](https://auveto.com/) |
-| Mercedes-Benz | A / B / CLA / E / CLS (2012–2015) | NTG 4.5 / NTG 4.7 | Verify Becker Map Pilot slot or 4-pin round LVDS connector | [View Kit →](https://auveto.com/) |
+| Lexus | GS Series (1999–2002) | Factory OEM Display Unit | Lexus GS specific interface; confirm dashboard connector type | [View Kit →](https://auveto.com/collections/lexus/) |
+| Toyota | Camry / RAV4 / Corolla (2014–2019) | Toyota Touch 2 / Entune 2.0 | Requires 16-pin / 28-pin factory harness match; no OEM CarPlay | [View Kit →](https://auveto.com/collections/toyota/) |
+| Mercedes-Benz | C / E / GLC / GLA (2015–2018) | NTG 5.0 / NTG 5.1 / NTG 5.2 | Requires active AUX or USB audio activation; LVDS 4-pin | [View Kit →](https://auveto.com/collections/carplay-module-for-benz/) |
+| Mercedes-Benz | A / B / CLA / E / CLS (2012–2015) | NTG 4.5 / NTG 4.7 | Verify Becker Map Pilot slot or 4-pin round LVDS connector | [View Kit →](https://auveto.com/products/wireless-apple-carplay-android-auto-retrofit-module-for-mercedes-benz-c-e-cla-ml-gl-glk-cls-slk-sl-a-b-class-2012-2015/) |
 
 ## 3-Step Pre-Order Verification
 
@@ -30,7 +30,7 @@ All modules ship worldwide and use non-destructive plug-and-play harnesses—no 
 
 Owners can install the module themselves using our step-by-step wiring diagrams or take the kit to any local car audio specialist. Need a quick check before ordering? Send a photo of your factory head unit screen to our technical support team.
 
-[Explore Full Product Catalog & Shipping Info on auveto.com →](https://auveto.com/)
+[Explore Full Product Catalog & Shipping Info on auveto.com →](https://auveto.com/collections/)
 
 ## Frequently Asked Questions
 
